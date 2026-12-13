@@ -1,0 +1,1 @@
+# manufacturing-ai-automation-starter-kit
